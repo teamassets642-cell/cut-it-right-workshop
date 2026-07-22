@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "first publish"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/cut-it-right-workshop.git
+git push -u origin main
